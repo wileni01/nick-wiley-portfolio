@@ -1,0 +1,50 @@
+---
+title: "A disappearing star and a four-minute color lag"
+slug: "two-stars-in-public-telescope-data"
+client: "Independent project"
+role: "Archival astronomy"
+timeframe: "December 9, 2026"
+order: 4
+stack: []
+tags: ["Astronomy", "White dwarfs", "Time-domain surveys"]
+featured: false
+image: "/astronomy/two-stars/six-days-apart.png"
+imageKind: "photo"
+imageAlt: "Two ZTF images of the same field. Cyan marks point to a bright star on May 21 and a barely visible spot on May 27, 2023."
+imageCaption: "The neighboring stars make good landmarks. Find the cyan marks in the left image, then look at the same spot on the right. Both images use the same red filter and brightness scale. Images from ZTF and Caltech/IPAC."
+summary: "In two telescope images taken six days apart, the same star loses 92% of its red light. In another patch of sky, a white dwarf brightens every 13 minutes. Its red light peaks about four minutes before its blue-green light."
+---
+
+## How long has this star been fading?
+
+The star in those images is J171537.24−135235.6. Gaia’s measurements suggest it is a cool dwarf star, and Gaia had already flagged it as variable. I picked it out while using OpenAI Codex to search public Rubin Observatory alerts for stars that repeatedly grew much fainter. An alert tells you what changed in a survey image. With a nearby star only eight arcseconds away, I wanted to know which star had changed, and whether a different telescope had seen it happen.
+
+The Zwicky Transient Facility (ZTF) photographed the field twice on May 27, 2023, 82 seconds apart in overlapping survey fields. Each exposure had its own bright comparison image. One measurement left 8.1% of the star’s usual red light and the other left 9.0%. Eight comparison stars in each field agreed to within a few percent as a group. Subtracting the bright and faint images put the missing light within 0.16 arcseconds of the target. [ZTF image archive](https://irsa.ipac.caltech.edu/Missions/ztf.html)
+
+Working backward, I could trace deep fades to **October 2007**. Four Catalina measurements that night put the star about 64% below its brightness on a comparable night in 2008. Eleven other stars in the same field showed essentially no change as a group. In June 2011, Pan-STARRS caught it twice, 22 minutes apart, with only 28–30% of its usual far-red light. Together with the 2026 measurements, that gives a record of fading spanning nearly nineteen years. [Catalina measurements](http://nunuku.caltech.edu/cgi-bin/getcssconedb_id.cgi?ID=3013126016611&OUT=csv&SHORT=long) · [Pan-STARRS measurements](https://catalogs.mast.stsci.edu/api/v0.1/panstarrs/dr2/detection.csv?objID=91342589051528513)
+
+![Red-light measurements from January through September 2026, with a prolonged faint interval and partial recovery.](/astronomy/two-stars/fading-season.png)
+
+*Each dot is one ZTF red exposure, measured against a bright image from the same camera field. The rings mark four dips during the recovery. Gaps are days without a measurement in this sample.*
+
+The 2026 images caught a prolonged faint spell. Across 49 observed dates from January 20 through June 20, all 54 red measurements were below 40% of the bright reference. On February 7 about 90% or more was missing in each of two fields. In July the star briefly recovered to about 60%. Rubin independently caught it at 14% of its reference brightness in a far-red filter on June 12. [Rubin alert history](https://lsst.fink-portal.org/170437563632845536)
+
+As the star recovered, four low points fell around May 16, June 9, July 3 and July 27–28. Using only the red measurements through June 21 gave a spacing of about 24.7 days. After accounting for the overall brightening, its predicted ups and downs tracked later measurements in both colors. I tested this after seeing the season, and earlier years give little support for the same rhythm, so I’d look for it during another recovery before calling it an orbit.
+
+Color offers a different clue. During a shallower fade in April 2014, SkyMapper measured the star through four filters in 84 seconds. Compared with a brighter June night, it retained 57% of its blue-green light and 90% in the reddest filter. Dust can preferentially block blue light. An eclipse that hides a bluer component of an unresolved system could also change its color. A simple eclipse that repeats unchanged runs into trouble here. Across ZTF’s 2018–2025 observations, no single fixed dim interval repeating every 0.5 to 3,500 days covers all five securely dim nights while avoiding all 322 securely bright ones. A spectrum in and out of a fade would help distinguish those explanations. [SkyMapper survey](https://doi.org/10.1017/pasa.2024.53) · [Published study of deep-fading stars](https://arxiv.org/abs/2508.03964)
+
+## What time is maximum brightness?
+
+The other lead, GALEX J052449.7−302020, came from a search of 2,079 white-dwarf targets. NASA’s TESS satellite, ESA’s Gaia spacecraft and ZTF each measured a brightness cycle of **13.2154 minutes**. Once that clock was in hand, I could take observations made years apart and sort them by where they fell within a single cycle.
+
+![ZTF and DECam brightness measurements folded onto the same 13-minute cycle. The red curve peaks first and the blue-green curve peaks about four minutes later.](/astronomy/two-stars/four-minutes-in-color.png)
+
+*The curves in both panels are simple sinusoidal fits to ZTF data from California. The lower panel shows what a different telescope in Chile measured years earlier. Each filter has its own brightness baseline.*
+
+The red peak came first. Across 151 ZTF observations on 126 nights, allowing each color its own pulse shape put the blue-green peak **3.9 minutes later**. Resampling whole nights gives a 95% interval of 2.2–5.9 minutes. I then asked the older Chilean data to choose between two predictions. Would the colors peak together, or would they keep the ZTF offset? Using nine nights to calibrate each prediction and testing it on the tenth, the offset predicted better on seven of ten nights and cut the total weighted prediction error by more than half. [NOIRLab Source Catalog](https://datalab.noirlab.edu/data/nsc)
+
+I also measured the star directly in all 17 Chilean images. Fitting a simple wave to those measurements put the peaks 4.3 minutes apart. An additional pair turned up on December 9, 2018. The telescope took a red exposure, then a blue-green exposure 3 minutes 56 seconds later. The California model puts each exposure near its own color’s peak. Compared with nearby stars, the target was indeed bright in both exposures. A complete cycle in both colors would be a stronger test.
+
+Astronomers had already selected this object for a magnetic-white-dwarf program, and a different magnetic white dwarf has shown a color offset. One possibility is a rotating star with differently colored regions coming into view. The clock measures a repeating brightness pattern, and the archival measurements sampled the colors on different cycles. A camera recording both colors simultaneously for two hours could watch about nine cycles and show whether the peaks really arrive four minutes apart each time. ESO also lists 83 one-minute visible-light spectra covering ten cycles, with public release scheduled for December 13, 2026. Those spectra could show which parts of the star’s spectrum change as it brightens. [Swift target list](https://swift.gsfc.nasa.gov/proposals/c22_acceptarg.html) · [Earlier color-offset observation](https://arxiv.org/abs/1802.02636) · [ESO observing log](https://archive.eso.org/tap_obs/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT+dp_id%2Cobject%2Cdate_obs%2Crelease_date%2Cexposure+FROM+dbo.raw+WHERE+ob_id%3D4683263+AND+object%3D%27GALEX+J052449.7-302020%27)
+
+I used Codex to retrieve the observations, write and run the analysis, and help draft this post. The telescope teams collected the data. These are archival results awaiting independent review. The measurements, comparison stars and timing checks are available for anyone who wants to try a different explanation. [Download the evidence for both stars](/astronomy/two-stars/measurements.zip)
