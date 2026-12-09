@@ -4,26 +4,30 @@ cardTitle: "Cut & Run"
 slug: "cut-and-run"
 client: "Independent project"
 role: "Gameplay and build engineering at Sushi Sunday Studio"
-timeframe: "2026"
+timeframe: "Updated December 2026"
 order: 2
 featured: true
-summary: "I wanted to make the kind of pirate strategy game I’d have played for hours as a kid. I put together a playable Windows build with a new story and updated art for the ships and ports."
-languages: [C, Python]
-stack: [SDL, CMake, Windows x64]
+summary: "I’m building the pirate strategy game I wanted as a kid. You sail from Tortuga, take a crew ashore, and decide how much you can carry back before the town catches up. Your crew gets a share of whatever makes it home."
+languages: [TypeScript]
+stack: [Electron, Vite]
 tags: [Pirate strategy, Independent game, Caribbean, Fleet management]
-image: "/images/projects/cut-and-run-at-sea.webp"
+image: "/images/projects/cut-and-run-wreck-cay.webp"
 imageKind: "screenshot"
-imageAlt: "A pirate sloop under sail along a rocky Caribbean coast"
-imageCaption: "Sailing and fleet interface from the project site."
+imageAlt: "A longboat on the beach at Wreck Cay, with ten crew ashore and the town guard approaching."
+imageCaption: "Wreck Cay in the fourth Mac playtest build. The crew is ashore, the boat is still empty, and the guard boat is on its way."
 liveUrl: "https://cutandrungame.com/"
 liveLabel: "Visit the game site"
 ---
 
-## Getting the story into the game
+## What makes a raid worth playing twice?
+
+In one of my playtests, I landed ten people at a creek and left two to hold the alarm bell. We got the silver and both coin chests back to the boat. When we pushed off, the fort’s soldiers were 44 metres away. I brought home 152 pieces and everyone who had landed. That narrow escape was the part I wanted to play again.
+
+Another run showed me where the controls got in the way. Three times, I gave someone a walking order and they put down the prize they were carrying. I changed the rule so a carrier keeps hold of it on the way to the boat. I also tried a faster pace, a looser formation, and a closer view. The fourth Mac playtest build lets me jump straight back into Wreck Cay or Campeche and try the same landing with different orders.
+
+## The earlier Windows build
 
 I put the Lantern Compact story into the campaign and worked through how missions load their dialogue and pick up after a save. I swapped in new ship sprites, port art, and interface graphics, then checked how they looked in the game.
-
-## Playing through the same thing twice
 
 I wanted to be able to run the same playtest twice and see what changed. I had Claude Code help with a test driver that sends input through SDL the same way the player’s controls reach the game. That gave me a way to repeat menu, campaign, and save checks. I used Codex to check that the game loaded the new mission text and that the other mission fields stayed intact.
 

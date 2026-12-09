@@ -1,0 +1,25 @@
+---
+title: "Everdash: keeping an older dashboard useful"
+cardTitle: "Everdash"
+slug: "everdash"
+client: "Independent project"
+role: "Infotainment software development"
+timeframe: "December 2026"
+order: 2.1
+languages: [Rust]
+stack: [Linux, QEMU]
+tags: [Infotainment, Open source, Software repair, Older cars]
+image: "/images/projects/everdash-display.webp"
+imageKind: "illustrative"
+imageAlt: "Everdash home screen concept with music from a connected phone and shortcuts to Home and Work."
+imageCaption: "Design concept for the Everdash home screen."
+summary: "A car can outlast support for its dashboard software by years. I’m building Everdash on open-source Linux so owners can keep their original screen, add useful features, and repair the software that runs it."
+---
+
+The project started when I plugged my phone into my car and CarPlay wouldn’t start. I eventually got [my own startup screen running on the factory unit](/work/car-infotainment). Everdash takes that idea further. I want the screen that already fits the car to stay useful when the original software stops getting fixes. Keeping the familiar controls matters to me as much as adding new ones.
+
+## A repair you can hear
+
+One of my first tests was a song coming out of the wrong speaker. In a simulator running the Linux dashboard, I could report the problem from a phone, apply a correction to the audio settings, and switch back to the earlier settings. A separate computer recorded both stereo channels so I could check where the sound actually went.
+
+I’m starting with one dashboard configuration. The simulator also lets me try things like switching from music to the rear camera when the driver selects reverse. The next milestone is to verify those functions on the original hardware and demonstrate a reliable way back to the factory software.

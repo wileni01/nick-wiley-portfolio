@@ -16,7 +16,6 @@ export function CaseStudyCard({
   variant?: "side-quest" | "work";
 }) {
   const isSideQuest = variant === "side-quest";
-  const Heading = isSideQuest ? "h2" : "h3";
   const cover = study.image && (
     <div className={study.imageKind === "illustrative" ? "project-image project-image-illustration" : "project-image"}>
       <Image
@@ -38,10 +37,10 @@ export function CaseStudyCard({
       {media}
       <div className="project-info">
         {!isSideQuest && <p className="eyebrow">{study.status ?? study.client}</p>}
-        <Heading>
+        <h3>
           <Link href={`/work/${study.slug}`} className="project-link">{study.cardTitle ?? study.title}</Link>
           <ArrowUpRight size={21} strokeWidth={1.5} aria-hidden="true" />
-        </Heading>
+        </h3>
         <p className="project-summary">{study.summary}</p>
         {isSideQuest ? (
           study.liveUrl && (
